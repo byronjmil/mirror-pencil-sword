@@ -1,14 +1,16 @@
 import java.util.Random;
 
-public class Player {
-    int chips;
+public class Player{
+	int chips;
+	String name;
 
-    public Player (){
-        Random rand = new Random();
-        this.chips = (rand.nextInt(40) + 1) * 5;
-    }
-    public void hi() {
-        System.out.println("Hello, Java on macOS!");
-        System.out.println(this.chips);
-    }
+	public Player(String name){
+		this.name = name;
+		Random rand = new Random();
+		this.chips = (rand.nextInt(40) + 1) * 5;
+	}
+
+	public void status(){
+		System.out.println(this.name + " has " + this.chips + " chips.");
+	}
 }
